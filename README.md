@@ -1,16 +1,18 @@
-## Hi there 👋
+# Mohamed Ebrahim
 
-<!--
-**Mohamedebrahim31/Mohamedebrahim31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Financial Accountant & Data Analyst** · Egypt
 
-Here are some ideas to get you started:
+I'm an accountant with 4+ years in financial reporting, AP/AR and reconciliation. I work with SQL, Python and Power BI to turn raw data into clear analysis and dashboards.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+- Gold Price Analysis: 511 monthly gold prices, SQL year-over-year analysis, Python charts, Power BI dashboard
+- World Population Dashboard: 234 countries 1970-2023, SQL cleaning, pandas analysis, Power BI dashboard
+- Palmer Penguins Analysis: 344 penguin records, pandas cleaning, Power BI dashboard
+
+### Tools
+SQL Server (SSMS) · Python (pandas, matplotlib, plotly) · Power BI (DAX) · Advanced Excel · QuickBooks · Peachtree
+
+### Accounting
+Financial statements (Income Statement, Balance Sheet) · AP/AR · Account reconciliation · IFRS
+
+momoelaskary35@gmail.com
